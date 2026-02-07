@@ -1,0 +1,73 @@
+/* Animation Classes */
+
+.animate {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform, opacity;
+}
+
+/* Fade Up */
+.animate.fade-up {
+    transform: translateY(50px);
+}
+
+/* Fade Down */
+.animate.fade-down {
+    transform: translateY(-50px);
+}
+
+/* Fade Left */
+.animate.fade-left {
+    transform: translateX(50px);
+}
+
+/* Fade Right */
+.animate.fade-right {
+    transform: translateX(-50px);
+}
+
+/* Scale */
+.animate.scale-up {
+    transform: scale(0.8);
+}
+
+/* Active State */
+.animate.visible {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+}
+
+/* Stagger Delays */
+.delay-100 {
+    transition-delay: 0.1s;
+}
+
+.delay-200 {
+    transition-delay: 0.2s;
+}
+
+.delay-300 {
+    transition-delay: 0.3s;
+}
+
+.delay-400 {
+    transition-delay: 0.4s;
+}
+
+/* Typing Effect Cursor */
+.typing-cursor::after {
+    content: '|';
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
